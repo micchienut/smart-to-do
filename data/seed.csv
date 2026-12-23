@@ -1,0 +1,152 @@
+id,text_marked,priority,category,ref_datetime,gold_due,gold_duration_min,source,split
+1,kerjain thesis jam 2 urgent,high,study,2026-12-19 15:14,2026-12-20 14:00,,seed,train
+2,mandi sore keramas 1 jam,low,personal,2026-12-19 15:14,2026-12-19 17:00,60,seed,train
+3,post linkedin graduation,low,work,2026-12-19 15:14,,,seed,train
+4,tidur siang 20 mins,low,personal,2026-12-19 15:14,,20,seed,train
+5,konsultasi thesis 21 dec 2:30pm,medium,study,2026-12-19 15:14,2026-12-21 14:30,,seed,train
+6,beli aqua,low,errands,2026-12-19 15:14,,,seed,train
+7,kasih label ke dataset 30 menit,medium,work,2026-12-19 15:14,,30,seed,train
+8,beli netflix,low,errands,2026-12-19 15:14,,,seed,train
+9,claude subscription tgl 7,high,errands,2026-12-19 15:14,2027-01-07 09:00,,seed,train
+10,cas powerbank,low,personal,2026-12-19 15:14,,,seed,train
+11,packing for bandung trip,low,errands,2026-12-14 21:00,,,seed,val
+12,run indobert thesis 1 jam,medium,study,2026-12-19 15:14,,60,seed,val
+13,recheck thesis bab 3,medium,study,2026-12-19 15:15,,,seed,train
+14,beli obat,low,errands,2026-12-19 15:15,,,seed,train
+15,cuci piring,low,errands,2026-12-19 15:15,,,seed,train
+16,belajar test MT,medium,study,2026-12-12 13:00,,,seed,train
+17,chat bu rina soal project plan max sabtu,high,study,2026-12-19 15:17,2026-12-26 09:00,,seed,train
+18,kontrol gigi sabtu depan,medium,health,2026-12-19 15:18,2026-12-26 09:00,,seed,train
+19,portfolio website 1 jam,medium,work,2026-12-19 15:34,,60,seed,val
+20,labeling dataset project 1 hr,medium,work,2026-12-19 15:35,,60,seed,val
+21,kerjain poster thesis,medium,study,2026-12-19 15:35,,,seed,train
+22,confirm thesis bab 4,medium,study,2026-12-19 15:36,,,seed,train
+23,cari kerja & apply,medium,work,2026-12-19 15:37,,,seed,train
+24,revisi thesis bab 2 urgent,high,study,2026-12-19 20:34,,,seed,train
+25,final report enrichment ddl 21 dec,high,work,2026-12-19 20:35,2026-12-21 09:00,,seed,train
+26,logbook dec,medium,work,2026-12-19 20:37,,,seed,val
+27,isi form skripsi lili & aldo besok,high,study,2026-12-19 20:46,2026-12-20 09:00,,seed,train
+28,2026 wrapped post plan,low,personal,2026-12-19 21:55,,,seed,train
+29,bikin seed raw data project 1 jam,medium,work,2026-12-20 21:43,,60,seed,train
+30,2026 wrapped post edit pt 1,low,personal,2026-12-21 12:39,,,seed,train
+31,2026 wrapped post edit pt 2,low,personal,2026-12-21 12:40,,,seed,train
+32,krm laporan -> pak aldo by tonight,high,work,2026-12-21 13:24,2026-12-21 19:00,,seed,train
+33,weekly groceries,low,errands,2026-12-21 13:24,2026-12-27 09:00,,seed,train
+34,dinner w divisi hr ini jam 8,medium,personal,2026-12-21 13:24,2026-12-21 20:00,,seed,train
+35,audit docs prep,medium,work,2026-12-21 13:24,,,seed,val
+36,minta approval ke spv,medium,work,2026-12-21 13:24,,,seed,train
+37,email bu sinta laporan magang,medium,work,2026-12-21 13:24,,,seed,train
+38,kerjain fitur rekomendasi makanan max today,high,work,2026-12-21 13:24,2026-12-21 22:00,,seed,train
+39,set priority backlog,medium,work,2026-12-21 13:24,,,seed,train
+40,daily standup jam 8,medium,work,2026-12-21 13:24,2026-12-22 08:00,,seed,train
+41,appointment salon 7pm,medium,personal,2026-12-21 13:24,2026-12-21 19:00,,seed,val
+42,approval logbook,medium,work,2026-12-21 13:24,,,seed,train
+43,weekly budget check,medium,personal,2026-12-21 13:24,2026-12-27 09:00,,seed,val
+44,fix UI and change req,medium,work,2026-12-21 13:24,,,seed,train
+45,beli susu 2 lt,low,errands,2026-12-21 13:24,,,seed,train
+46,soljum,medium,personal,2026-12-21 13:24,2026-12-25 12:00,,seed,train
+47,misa jumat prtm,medium,personal,2026-12-21 13:24,2027-01-01 09:00,,seed,train
+48,gereja sore,medium,personal,2026-12-21 13:24,2026-12-27 17:00,,seed,train
+49,gereja,medium,personal,2026-12-21 13:24,2026-12-27 09:00,,seed,train
+50,brunch sama adit,medium,personal,2026-12-21 13:24,2026-12-22 10:00,,seed,val
+51,renew member parkir,medium,errands,2026-12-21 13:24,,,seed,train
+52,kerjain lembur today,high,work,2026-12-21 13:24,2026-12-21 22:00,,seed,train
+53,after office date <3,medium,personal,2026-12-21 13:24,2026-12-21 18:00,,seed,train
+54,jmpt anak dr skolah,medium,personal,2026-12-21 10:00,2026-12-21 13:00,,seed,train
+55,beli piano baru,low,errands,2026-12-21 10:00,,,seed,val
+56,vaksin baby anetta penting,high,health,2026-12-21 10:00,,,seed,val
+57,bayar uang sklh juli,medium,errands,2026-12-21 10:00,,,seed,val
+58,graduation abang tgl 19,medium,personal,2026-12-21 10:00,2027-01-19 09:00,,seed,train
+59,belanja bulanan,low,errands,2026-12-21 10:00,,,seed,train
+60,bayar wifi tanggal 5,high,errands,2026-12-21 10:00,2027-01-05 09:00,,seed,train
+61,urus ijazah adek,medium,errands,2026-12-21 10:00,,,seed,train
+62,fotocopy KK,low,errands,2026-12-21 10:00,,,seed,val
+63,maksi sama mama2,low,personal,2026-12-21 10:00,2026-12-21 13:00,,seed,train
+64,christmas dinner tgl 24,medium,personal,2026-12-21 10:00,2026-12-24 19:00,,seed,train
+65,natalan sekolah adek tgal 23,medium,personal,2026-12-21 10:00,2026-12-23 09:00,,seed,train
+66,beli makan malem,low,errands,2026-12-21 10:00,2026-12-21 19:00,,seed,train
+67,cuci mobil,low,errands,2026-12-21 10:00,,,seed,train
+68,laundry,low,errands,2026-12-21 10:00,,,seed,train
+69,cuci baju,low,errands,2026-12-21 10:00,,,seed,val
+70,sapu rumah,low,errands,2026-12-21 10:00,,,seed,val
+71,pel,low,errands,2026-12-21 10:00,,,seed,train
+72,susun lemari,low,errands,2026-12-21 10:00,,,seed,train
+73,packing baju liburan adek,low,errands,2026-12-21 10:00,,,seed,train
+74,angkat jemuran,low,errands,2026-12-21 10:00,,,seed,train
+75,baca ppt project & isi form ddl today,high,study,2026-12-21 16:35,2026-12-21 22:00,,seed,val
+76,2026 wrapped post edit pt 3,low,personal,2026-12-22 09:14,,,seed,train
+77,revisi thesis asap,high,study,2026-12-22 09:14,2026-12-22 22:00,,seed,train
+78,ngegym jam 8 mlm,low,health,2026-12-23 13:23,2026-12-23 20:00,,seed,train
+79,jalan pagi 6am,low,health,2026-12-23 13:23,2026-12-24 06:00,,seed,train
+80,"pilates, sabtu 1-3pm",medium,health,2026-12-23 13:23,2026-12-26 13:00,120,seed,train
+81,reformer class di sorrento,medium,health,2026-12-23 13:23,,,seed,train
+82,hotmat jam 7-7:40 besok pagi,medium,health,2026-12-23 13:23,2026-12-24 07:00,40,seed,train
+83,morning walk! @ kompleks aja,low,health,2026-12-23 13:23,2026-12-24 07:00,,seed,val
+84,sunday run 🏃,low,health,2026-12-23 13:23,2026-12-27 09:00,,seed,train
+85,lari pagiii sama dia,low,health,2026-12-23 13:23,2026-12-24 07:00,,seed,val
+86,MCU rs mayapada,medium,health,2026-12-23 13:23,,,seed,train
+87,medical check up hari jumat 13:00,medium,health,2026-12-23 13:23,2026-12-25 13:00,,seed,val
+88,run @ gbk jam 7pm,low,health,2026-12-23 13:23,2026-12-23 19:00,,seed,train
+89,vaksin choco sun 3pm,medium,health,2026-12-23 13:23,2026-12-27 15:00,,seed,train
+90,"imunisasi, tue 2pm",medium,health,2026-12-23 13:23,2026-12-29 14:00,,seed,train
+91,puppy yoga pp 7am tmr,medium,health,2026-12-23 13:23,2026-12-24 07:00,,seed,train
+92,jalan2 kompleks after work 22:00,low,health,2026-12-23 13:23,2026-12-23 22:00,,seed,train
+93,spa dayy sabtu jam 11!,medium,personal,2026-12-23 13:23,2026-12-26 11:00,,seed,train
+94,masak nasi,low,errands,2026-12-23 13:32,,,seed,train
+95,mandi 15 menit,low,personal,2026-12-23 13:32,,15,seed,train
+96,masak telor,low,errands,2026-12-23 13:32,,,seed,val
+97,set backlog for today 5 mins,medium,work,2026-12-23 13:32,2026-12-23 22:00,5,seed,train
+98,nambah accent color,medium,work,2026-12-23 13:32,,,seed,train
+99,bikin dark mode,medium,work,2026-12-23 13:32,,,seed,val
+100,build accessibility larger text,medium,work,2026-12-23 13:32,,,seed,train
+101,kirim project plan ke dosen bfore 1pm via teams,high,study,2026-12-23 09:00,2026-12-23 13:00,,seed,train
+102,otw ke cafe,low,personal,2026-12-23 13:32,,,seed,val
+103,packing baju ke koper #1,low,errands,2026-12-23 13:32,,,seed,train
+104,packing baju ke koper #2,low,errands,2026-12-23 13:32,,,seed,train
+105,packing buku ke kardus 30 mnt,low,errands,2026-12-23 13:32,,30,seed,train
+106,workout 15 mnt,low,health,2026-12-23 13:32,,15,seed,train
+107,morning prayer,low,personal,2026-12-23 13:32,2026-12-24 07:00,,seed,val
+108,cari hotel buat ke solo,medium,errands,2026-12-23 13:32,,,seed,train
+109,revisi poster thesis,medium,study,2026-12-23 13:32,,,seed,val
+110,latihan presentasi thesis,medium,study,2026-12-23 13:32,,,seed,train
+111,latihan interview,medium,work,2026-12-23 13:32,,,seed,train
+112,sql masterclass #1,medium,study,2026-12-23 13:32,,,seed,val
+113,prep dnd session arnd 1 jam,low,personal,2026-12-23 13:32,,60,seed,train
+114,shift malem jmt 1am-5am,medium,work,2026-12-27 23:10,2027-01-01 01:00,240,seed,train
+115,tidur bentar 10 menit,low,personal,2026-12-27 23:10,,10,seed,train
+116,laporan stase forensik sblm 10pm hr ini!!! urg,high,work,2026-12-27 18:00,2026-12-27 22:00,,seed,train
+117,[URG] registrasi ulang semester dpn,high,errands,2026-12-27 23:10,,,seed,train
+118,"belajar osce, cram 3 jam",medium,work,2026-12-27 23:10,,180,seed,val
+119,D-DAY OSCE sabtu 9am,high,work,2026-12-27 23:10,2027-01-02 09:00,,seed,train
+120,ujian obgyn hr rabu 10 pagi,high,work,2026-12-27 23:10,2026-12-30 10:00,,seed,train
+121,"laporan koas -> dok anita, 10pm today",high,work,2026-12-27 18:00,2026-12-27 22:00,,seed,val
+122,"chat ci anna ttg pasien di igd, imp",high,work,2026-12-27 23:10,,,seed,train
+123,jadwal shift pagi 7am-12pm di klinik pratama,medium,work,2026-12-27 23:10,2026-12-28 07:00,300,seed,train
+124,"praktek koas gigi w/ drg. andika, senin dari jam 8am",medium,work,2026-12-27 23:10,2026-12-28 08:00,,seed,train
+125,lunch 12:00-13:00,low,personal,2026-12-27 23:10,2026-12-28 12:00,60,seed,val
+126,visit pasien ward anak 11am,medium,work,2026-12-27 23:10,2026-12-28 11:00,,seed,train
+127,susun coass report 1.5 jam,medium,work,2026-12-27 23:10,,90,seed,train
+128,fix rundown event NYE before 10am,high,work,2026-12-28 08:00,2026-12-28 10:00,,seed,train
+129,"[H-2] site visit kempinski GI, 11am",medium,work,2026-12-28 08:00,,,seed,train
+130,[H-1] technical meeting with all vendor,medium,work,2026-12-28 08:00,,,seed,train
+131,[H-1] load in barang2 10 malem,medium,work,2026-12-28 08:00,,,seed,train
+132,IG story h-1 event announcement,medium,work,2026-12-28 08:00,,,seed,train
+133,final food tasting di catering primrose,medium,work,2026-12-28 08:00,,,seed,train
+134,decor venue start 6pm tgl 29,medium,work,2026-12-28 08:00,2026-12-29 18:00,,seed,train
+135,d-day event 31 dec 7pm-1am,high,work,2026-12-28 08:00,2026-12-31 19:00,360,seed,train
+136,load out brg2 1 jan 3am,medium,work,2026-12-28 08:00,2027-01-01 03:00,,seed,val
+137,confirm rsvp lagi sblm 29 dec,high,work,2026-12-28 08:00,2026-12-29 09:00,,seed,train
+138,[IMP] site check kempinski d-day 5pm,high,work,2026-12-28 08:00,,,seed,val
+139,briefing before event 6pm 31 dec,medium,work,2026-12-28 08:00,2026-12-31 18:00,,seed,val
+140,pelunasan dp venue 30dec,high,errands,2026-12-28 08:00,2026-12-30 09:00,,seed,train
+141,call w client 2am-3am,medium,work,2027-01-13 19:00,2027-01-14 02:00,60,seed,train
+142,finish design by 9pm tmr,high,work,2027-01-13 19:00,2027-01-14 21:00,,seed,train
+143,portfolio update (santai),low,work,2027-01-13 19:00,,,seed,val
+144,logo design for client mary (due: 16 jan),high,work,2027-01-13 19:00,2027-01-16 09:00,,seed,train
+145,"yoga session at jimbaran, 19 jan 6am",medium,health,2027-01-13 19:00,2027-01-19 06:00,,seed,train
+146,kecak dance show bareng client today 8pm,medium,work,2027-01-13 19:00,2027-01-13 20:00,,seed,train
+147,design research,medium,work,2027-01-13 19:00,,,seed,train
+148,renangg (decompress!!) 4pm,low,health,2027-01-13 19:00,2027-01-14 16:00,,seed,train
+149,meeting client 4am-5am,medium,work,2027-01-13 19:00,2027-01-14 04:00,60,seed,train
+150,wfc di sbux jam 1-5,medium,work,2027-01-13 19:00,2027-01-14 13:00,240,seed,val
+151,potatohead beach clubb bsk 1pm,medium,personal,2027-01-13 19:00,2027-01-14 13:00,,seed,train
