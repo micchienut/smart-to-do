@@ -72,6 +72,8 @@ git switch -c feat/quick-add-parser
 
 ### Commits
 
+**The owner commits and pushes themselves.** Don't run `git commit`, `git merge` or `git push`. When changes are ready, suggest a branch name, a commit message and a description (body) in the format below.
+
 [Conventional Commits](https://www.conventionalcommits.org): `<type>(<scope>): <summary>`
 
 - Types: `feat`, `fix`, `docs`, `refactor`, `test`, `chore`, `data`, `model`
