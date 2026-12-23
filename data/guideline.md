@@ -88,7 +88,7 @@ Rule of thumb: **what you're doing** beats the topic. Buying medicine is errands
 
 ## 6. Priority
 
-- **high**: urgency word (`urgent`, `asap`, `penting`), or a hard external deadline (submit, pay by a date).
+- **high**: urgency word (`urgent`, `asap`, `penting`), or a hard external deadline (submit, pay by a date). A month alone (`bayar uang sklh juli`) is not a hard deadline.
 - **low**: routine with no deadline (`cuci piring`, `cas powerbank`).
 - **medium**: everything else.
 
@@ -96,4 +96,4 @@ Rule of thumb: **what you're doing** beats the topic. Buying medicine is errands
 
 - v0.1: first draft from seed and raw rows.
 - v0.2: decided weekday/"depan", sore = 17:00, unstated duration = empty, `tidur siang` → personal. Hours with no am/pm now use context words (e.g. dinner → pm).
-- v0.3 (2026-12-23): date-only = 09:00; `today`/`asap` = 22:00; `weekly` = Sunday; `jumat prtm`/`jumper` = first Friday of the month; activities that imply a day or time (church, soljum, brunch, maksi, school pickup, after office, dinner); chores → errands; estimates never go in `gold_duration_min`. New OPEN items: recurring tasks, activity names with time words, first Friday written on that day.
+- v0.3 (2026-12-23): date-only = 09:00; `today`/`asap` = 22:00; `weekly` = Sunday; `jumat prtm`/`jumper` = first Friday of the month; activities that imply a day or time (church, soljum, brunch, maksi, school pickup, after office, dinner); chores → errands; estimates never go in `gold_duration_min`. New OPEN items: recurring tasks, activity names with time words, first Friday written on that day. A month alone is not a hard deadline for priority.
