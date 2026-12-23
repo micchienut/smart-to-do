@@ -12,7 +12,7 @@ One rule per decision. When unsure, follow the closest example. Anything marked 
 
 | Label | What | Include in span | Examples |
 |---|---|---|---|
-| `PERSON` | Someone the task involves | Honorifics and family terms | `[Bu Rina]`, `[Pak Budi]`, `[mama]`, `[adek]` |
+| `PERSON` | Someone the task involves | Honorifics, family terms, nicknames and relationship words | `[Bu Rina]`, `[Pak Budi]`, `[mama]`, `[adek]`, `[ayang]`, `[bestie]`, `[spv]` |
 | `DATE` | A day | Words like tgl/tanggal | `[besok]`, `[lusa]`, `[Jumat]`, `[tgl 12 Jan]`, `[21 dec]` |
 | `TIME` | A time of day or a time range | "jam", am/pm, period words | `[jam 3]`, `[2:30pm]`, `[nanti sore]`, `[jam 10-11]` |
 | `LOCATION` | Where the task happens | Place names | `[Indomaret]`, `[kampus]`, `[sekolah]` |
@@ -22,6 +22,7 @@ Do **not** tag:
 - Urgency words (`urgent`, `asap`, `penting`). They affect priority (and `asap` sets `gold_due`, see section 3), but aren't spans.
 - Brands, apps and services that aren't places (`netflix`, `claude subscription`).
 - Destinations where the task doesn't happen: `packing for bandung trip` (you pack at home).
+- Pronouns (`dia`, `aku`, `kamu`, `mereka`): `lari pagi sama dia` has no PERSON span.
 
 When `[besok]{DATE} [pagi]{TIME}` appear together, tag them as two separate spans.
 
@@ -56,6 +57,7 @@ If the text states no day or time but the activity implies one, use the table. I
 |---|---|---|
 | `gereja`, `misa` (church) | Coming Sunday | 09:00 |
 | `soljum`, `solat jumat` | Coming Friday | 12:00 |
+| `morning …` / `… pagi` (`morning walk`, `lari pagi`) | today | 07:00 |
 | `brunch` | today | 10:00 |
 | `maksi`, `makan siang`, lunch | today | 13:00 |
 | `jemput anak`/`jmpt anak` (dr sekolah) | today | 13:00 |
@@ -96,4 +98,4 @@ Rule of thumb: **what you're doing** beats the topic. Buying medicine is errands
 
 - v0.1: first draft from seed and raw rows.
 - v0.2: decided weekday/"depan", sore = 17:00, unstated duration = empty, `tidur siang` → personal. Hours with no am/pm now use context words (e.g. dinner → pm).
-- v0.3 (2026-12-23): date-only = 09:00; `today`/`asap` = 22:00; `weekly` = Sunday; `jumat prtm`/`jumper` = first Friday of the month; activities that imply a day or time (church, soljum, brunch, maksi, school pickup, after office, dinner); chores → errands; estimates never go in `gold_duration_min`. New OPEN items: recurring tasks, activity names with time words, first Friday written on that day. A month alone is not a hard deadline for priority.
+- v0.3 (2026-12-23): date-only = 09:00; `today`/`asap` = 22:00; `weekly` = Sunday; `jumat prtm`/`jumper` = first Friday of the month; activities that imply a day or time (church, soljum, morning/pagi, brunch, maksi, school pickup, after office, dinner); chores → errands; estimates never go in `gold_duration_min`. New OPEN items: recurring tasks, activity names with time words, first Friday written on that day. A month alone is not a hard deadline for priority. Pronouns are not PERSON; nicknames and relationship words are.
