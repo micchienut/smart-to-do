@@ -12,7 +12,7 @@ One rule per decision. When unsure, follow the closest example. Anything marked 
 
 | Label | What | Include in span | Examples |
 |---|---|---|---|
-| `PERSON` | Someone the task involves | Honorifics, family terms, nicknames and relationship words | `[Bu Rina]`, `[Pak Budi]`, `[mama]`, `[adek]`, `[ayang]`, `[bestie]`, `[spv]`, `[client]` |
+| `PERSON` | Someone the task involves | Honorifics, family terms, nicknames and relationship words | `[Bu Rina]`, `[Pak Budi]`, `[mama]`, `[adek]`, `[ayang]`, `[bestie]`, `[spv]`, `[client]`, `[vendor]` |
 | `DATE` | A day | Words like tgl/tanggal | `[besok]`, `[lusa]`, `[Jumat]`, `[tgl 12 Jan]`, `[21 dec]` |
 | `TIME` | A time of day or a time range | "jam", am/pm, period words | `[jam 3]`, `[2:30pm]`, `[nanti sore]`, `[jam 10-11]` |
 | `LOCATION` | Where the task happens | Place names | `[Indomaret]`, `[kampus]`, `[sekolah]` |
@@ -99,4 +99,4 @@ Rule of thumb: **what you're doing** beats the topic. Buying medicine is errands
 
 - v0.1: first draft from seed and raw rows.
 - v0.2: decided weekday/"depan", sore = 17:00, unstated duration = empty, `tidur siang` → personal. Hours with no am/pm now use context words (e.g. dinner → pm).
-- v0.3 (2026-12-23): date-only = 09:00; `today`/`asap` = 22:00; `weekly` = Sunday; `jumat prtm`/`jumper` = first Friday of the month; activities that imply a day or time (church, soljum, morning/pagi, brunch, maksi, school pickup, after office, dinner); chores → errands; estimates never go in `gold_duration_min`. New OPEN items: recurring tasks, activity names with time words, first Friday written on that day. A month alone is not a hard deadline for priority. Pronouns are not PERSON; nicknames and relationship words are. Added urgency words `urg`, `[URG]`, `imp`; exams are hard deadlines. `H-n`/`D-day` without an event date: `gold_due` empty, tag as DATE. `santai` → low; `client` is PERSON; portfolio → work.
+- v0.3 (2026-12-23): date-only = 09:00; `today`/`asap` = 22:00; `weekly` = Sunday; `jumat prtm`/`jumper` = first Friday of the month; activities that imply a day or time (church, soljum, morning/pagi, brunch, maksi, school pickup, after office, dinner); chores → errands; estimates never go in `gold_duration_min`. New OPEN items: recurring tasks, activity names with time words, first Friday written on that day. A month alone is not a hard deadline for priority. Pronouns are not PERSON; nicknames and relationship words are. Added urgency words `urg`, `[URG]`, `imp`; exams are hard deadlines. `H-n`/`D-day` without an event date: `gold_due` empty, tag as DATE. `santai` → low; `client` and `vendor` are PERSON; portfolio → work.
