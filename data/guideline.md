@@ -44,6 +44,7 @@ When `[besok]{DATE} [pagi]{TIME}` appear together, tag them as two separate span
 | Time of day already passed today | Next day |
 | Time range (`jam 10-11`) | `gold_due` = start |
 | `jumat prtm` / `jumat pertama` / `jumper` | First Friday of this month if it hasn't passed; otherwise the first Friday of next month (written 21 Dec → 1 Jan). **OPEN:** if today is the first Friday |
+| `H-2`, `H-1`, `D-day` with no event date in the text | `gold_due` empty, even if a time is given. Still tag them as `DATE`. With the date in the text (`d-day 31 dec`), use that date |
 | `today` / `hari ini` / `max today` / `ddl today` / `asap`, no time | Today 22:00 (end of day) |
 | `weekly`, no day | Coming Sunday (weekday rule), 09:00 |
 | Other repeat words (`daily`, `bulanan`), no day or time | `gold_due` empty. **OPEN:** recurring tasks |
@@ -98,4 +99,4 @@ Rule of thumb: **what you're doing** beats the topic. Buying medicine is errands
 
 - v0.1: first draft from seed and raw rows.
 - v0.2: decided weekday/"depan", sore = 17:00, unstated duration = empty, `tidur siang` → personal. Hours with no am/pm now use context words (e.g. dinner → pm).
-- v0.3 (2026-12-23): date-only = 09:00; `today`/`asap` = 22:00; `weekly` = Sunday; `jumat prtm`/`jumper` = first Friday of the month; activities that imply a day or time (church, soljum, morning/pagi, brunch, maksi, school pickup, after office, dinner); chores → errands; estimates never go in `gold_duration_min`. New OPEN items: recurring tasks, activity names with time words, first Friday written on that day. A month alone is not a hard deadline for priority. Pronouns are not PERSON; nicknames and relationship words are. Added urgency words `urg`, `[URG]`, `imp`; exams are hard deadlines.
+- v0.3 (2026-12-23): date-only = 09:00; `today`/`asap` = 22:00; `weekly` = Sunday; `jumat prtm`/`jumper` = first Friday of the month; activities that imply a day or time (church, soljum, morning/pagi, brunch, maksi, school pickup, after office, dinner); chores → errands; estimates never go in `gold_duration_min`. New OPEN items: recurring tasks, activity names with time words, first Friday written on that day. A month alone is not a hard deadline for priority. Pronouns are not PERSON; nicknames and relationship words are. Added urgency words `urg`, `[URG]`, `imp`; exams are hard deadlines. `H-n`/`D-day` without an event date: `gold_due` empty, tag as DATE.
